@@ -1,1 +1,1 @@
-Shooting game like a Malaga
+Shooting game like a galaga
